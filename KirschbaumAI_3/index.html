@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KirschbaumAI | Applied AI Systems, Prototypes, and Product Delivery</title>
+    <meta
+      name="description"
+      content="KirschbaumAI builds applied AI systems, visual prototypes, and product-ready machine learning experiences for ambitious teams."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">
+          <span class="brand-mark">K</span>
+          <span class="brand-copy">
+            <strong>KirschbaumAI</strong>
+            <span>Applied AI Systems</span>
+          </span>
+        </a>
+        <nav class="topnav">
+          <a href="#expertise">What I Do</a>
+          <a href="#projects">Projects</a>
+          <a href="#ventures">Own Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero section">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Freelance AI venture • product-minded engineering</p>
+            <h1>
+              I build AI products that feel
+              <span>technically credible</span>
+              and commercially sharp.
+            </h1>
+            <p class="hero-lead">
+              KirschbaumAI combines machine learning, polished product thinking, and
+              visual systems that make complex work legible. The focus is practical:
+              impressive demos, production-ready architecture, and clear business value.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contact">Start a conversation</a>
+              <a class="button button-secondary" href="#projects">See selected work</a>
+            </div>
+            <ul class="hero-metrics">
+              <li>
+                <strong>AI systems</strong>
+                <span>LLM workflows, forecasting, speech, automation</span>
+              </li>
+              <li>
+                <strong>Delivery mode</strong>
+                <span>Prototype fast, design cleanly, scale deliberately</span>
+              </li>
+              <li>
+                <strong>Experience base</strong>
+                <span>Startup execution, enterprise projects, research depth</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-stage reveal">
+            <canvas id="hero-canvas" class="hero-canvas" aria-label="AI systems visualization"></canvas>
+            <div class="hero-overlay-card">
+              <p class="card-kicker">Currently building</p>
+              <h2>FollowFlash</h2>
+              <p>
+                AI-powered social media reply generation startup, developed from
+                January 2026 to June 2026 as a full-stack product initiative.
+              </p>
+              <div class="tag-row">
+                <span>LLM UX</span>
+                <span>Growth tooling</span>
+                <span>Product strategy</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section intro-grid">
+          <article class="panel reveal">
+            <p class="eyebrow">Positioning</p>
+            <h2>Who I am</h2>
+            <p>
+              Cornelius Kirschbaum. I translate AI capability into products, demos,
+              and systems that investors, customers, and technical stakeholders can
+              all believe in.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <p class="eyebrow">How I work</p>
+            <h2>Structured, expandable, pitch-ready</h2>
+            <p>
+              The site is modeled around reusable project, skill, and animation data
+              structures so the portfolio can grow without degrading design quality.
+            </p>
+          </article>
+          <article class="panel reveal">
+            <p class="eyebrow">Why it matters</p>
+            <h2>Impressive without chaos</h2>
+            <p>
+              The visual language is vibrant but controlled: cinematic contrast,
+              restrained motion, and technical credibility instead of startup noise.
+            </p>
+          </article>
+        </section>
+
+        <section class="section" id="expertise">
+          <div class="section-heading reveal">
+            <p class="eyebrow">What I do</p>
+            <h2>Core expertise fields, each paired with a living visual system</h2>
+            <p>
+              The animation framework is the heart of the experience: one shared
+              token system, one rendering loop, and pure draw functions that scale
+              from mobile previews to larger narrative moments.
+            </p>
+          </div>
+          <div id="expertise-grid" class="expertise-grid"></div>
+        </section>
+
+        <section class="section process-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Animation framework</p>
+            <h2>A reusable canvas system built for consistency and expansion</h2>
+          </div>
+          <div class="framework-grid">
+            <article class="panel reveal">
+              <h3>Token-driven design</h3>
+              <p>
+                All visuals rely on one shared `T` object: palette, glow values,
+                surface colors, text hierarchy, and responsive canvas behavior.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>Pure functions</h3>
+              <p>
+                Every animation is a pure `draw(ctx, width, height, time)` function.
+                That keeps the system testable, composable, and easy to extend.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>Mobile-first performance</h3>
+              <p>
+                Particle counts, blur cost, grid complexity, font sizes, and DPR are
+                adjusted per frame using the same token object instead of branching
+                into a separate mobile codebase.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>Future-ready orchestration</h3>
+              <p>
+                The rendering layer is independent. Scroll triggers, backend-fed
+                states, or later GSAP orchestration can be added without rewriting
+                the draw functions.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="projects">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Project overview</p>
+            <h2>Selected work history across enterprise, startup, and applied research</h2>
+            <p>
+              Each project uses the same structured schema: topic, timeframe,
+              company context, tags, impact framing, and a linked animation.
+            </p>
+          </div>
+          <div id="project-timeline" class="project-timeline"></div>
+        </section>
+
+        <section class="section" id="ventures">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Own projects</p>
+            <h2>Experiments, side products, and flexible spaces for ambitious ideas</h2>
+            <p>
+              This section is intentionally adaptable so hobby builds, live
+              visualizations, games, or analytics tools can all sit inside one
+              coherent portfolio system.
+            </p>
+          </div>
+          <div id="venture-grid" class="venture-grid"></div>
+        </section>
+
+        <section class="section about-section" id="about">
+          <div class="section-heading reveal">
+            <p class="eyebrow">More about me</p>
+            <h2>Technical credibility, awards, IP, and the story behind the work</h2>
+          </div>
+          <div class="about-grid">
+            <article class="panel reveal">
+              <h3>CV & profile</h3>
+              <p>
+                The current CV is available directly from this site as a source
+                document for deeper review.
+              </p>
+              <a class="inline-link" href="./cv_15-3.pdf" target="_blank" rel="noreferrer">Open CV PDF</a>
+            </article>
+            <article class="panel reveal">
+              <h3>Recognition</h3>
+              <p>
+                Reinforcement learning and self-driving car challenge wins, paired
+                with room for future video embeds and supporting media.
+              </p>
+            </article>
+            <article class="panel reveal">
+              <h3>Technical stack</h3>
+              <div id="skill-grid" class="skill-grid"></div>
+            </article>
+            <article class="panel reveal">
+              <h3>IP & badges</h3>
+              <p>
+                Patent work, academic distinctions, and certifications can be added
+                as expandable evidence blocks without disrupting the page flow.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+          <div class="contact-card reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Build something that looks exceptional and survives scrutiny</h2>
+              <p>
+                KirschbaumAI is positioned for high-leverage AI consulting, rapid
+                prototyping, technical storytelling, and future product development.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:hello@kirschbaumai.com">hello@kirschbaumai.com</a>
+              <a class="button button-secondary" href="./cv_15-3.pdf" target="_blank" rel="noreferrer">Review CV</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="project-dialog" class="project-dialog">
+      <button id="dialog-close" class="dialog-close" aria-label="Close project details">Close</button>
+      <div class="dialog-grid">
+        <div class="dialog-copy">
+          <p class="eyebrow" id="dialog-company"></p>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-timeframe" class="dialog-timeframe"></p>
+          <p id="dialog-description"></p>
+          <div id="dialog-tags" class="tag-row"></div>
+          <div id="dialog-highlights" class="detail-list"></div>
+        </div>
+        <div class="dialog-visual">
+          <canvas id="dialog-canvas" class="dialog-canvas" aria-label="Project visualization"></canvas>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

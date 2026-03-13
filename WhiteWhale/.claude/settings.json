@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//private/tmp/**)",
+      "Bash(npx create-next-app@latest whitewhale --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-pnpm --no-turbopack)"
+    ],
+    "additionalDirectories": [
+      "/Users/corneliuswiehl/Documents/projects/startup/websites/whitewhale-temp"
+    ]
+  }
+}
